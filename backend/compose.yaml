@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:17'
+    environment:
+      - 'POSTGRES_DB=aerobook'
+      - 'POSTGRES_PASSWORD=secret'
+      - 'POSTGRES_USER=aerobook'
+    ports:
+      - '5432'
