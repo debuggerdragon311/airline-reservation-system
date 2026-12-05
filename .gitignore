@@ -7,7 +7,7 @@
 # BlueJ files
 *.ctxt
 
-# Mobile Tools for Java (J2ME)
+# Mobile Tools for Java
 .mtj.tmp/
 
 # Package Files #
@@ -23,7 +23,7 @@
 hs_err_pid*
 replay_pid*
 
-# Environment variables - NEVER commit these
+# Environment variables
 .env
 *.env
 .env.local
@@ -41,10 +41,10 @@ build/
 .vscode/
 *.DS_Store
 
-# Maven wrapper (optional, keep if teammates don't have Maven installed)
-# .mvn/
-# mvnw
-# mvnw.cmd
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
 
 # Spring Boot
 spring-shell.log
