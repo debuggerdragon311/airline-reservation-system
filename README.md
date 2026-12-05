@@ -2,7 +2,9 @@
 
 # aerobook
 
-A concurrent reservation and logistics platform built to handle high-contention booking states, inventory locks, and distributed workflows.
-Covers flight reservations, hotel bookings, food services, and cargo management.
+A concurrency-safe reservation and logistics platform for high-contention booking states, inventory locking, and distributed workflows.
+Covers flight, train, and bus reservations, hotel bookings, and cargo management.
+
+> **Status:** Early development. Java/Spring Boot backend in progress.
 
 </div>
