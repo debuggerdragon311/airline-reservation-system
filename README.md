@@ -1,10 +1,24 @@
 <div align="center">
 
-# aerobook
+# (A)erobook
 
-A concurrency-safe reservation and logistics platform for high-contention booking states, inventory locking, and distributed workflows.
-Covers flight, train, and bus reservations, hotel bookings, and cargo management.
-
-> **Status:** Early development. Java/Spring Boot backend in progress.
+A booking platform I'm building to understand how travel systems actually work, like search,
+seat reservations, and what happens when two people try to book the same seat at the same time.
 
 </div>
+
+> **Status:** Work in progress. Flight catalog and search are live. Booking concurrency engine is 
+next.
+
+### Running it locally
+
+```zsh
+git clone https://github.com/debuggerdragon311/aerobook.git
+cd aerobook/backend
+```
+
+API runs on `http://localhost:8080/`.
+
+```zsh
+./mvnw spring-boot:run -q
+```
