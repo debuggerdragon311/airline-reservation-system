@@ -1,16 +1,10 @@
-# Compiled class file
+# Compiled class files & logs
 *.class
-
-# Log file
 *.log
+hs_err_pid*
+replay_pid*
 
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java
-.mtj.tmp/
-
-# Package Files #
+# Package Archives
 *.jar
 *.war
 *.nar
@@ -19,48 +13,33 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs
-hs_err_pid*
-replay_pid*
-
-# Environment variables
+# Environment variables & secrets (NEVER commit secrets)
 .env
+.env.*
 *.env
-.env.local
-.env.production
 
-# Build output
+# Build outputs
 target/
 build/
 
-# IDE files
+# IDE & OS clutter
 .idea/
 *.iml
 *.iws
 *.ipr
 .vscode/
 *.DS_Store
-
-# Maven wrapper
-.mvn/
-mvnw
-mvnw.cmd
+Thumbs.db
 
 # Spring Boot
 spring-shell.log
 
-# Frontend dependencies
+# Frontend dependencies & build output
 frontend/node_modules/
-
-# Bun
-frontend/bun.lockb
-*.lock
-
-# Vite build output
 frontend/dist/
 frontend/.vite/
 
-# Frontend env files
-frontend/.env
-frontend/.env.local
-frontend/.env.production
+# Large Datasets
+*.csv
+[Dd]ataset/
+dataset/
