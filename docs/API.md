@@ -21,8 +21,8 @@
     ```json
     {
       "flightId": "c4766e3f-6b43-4347-9b58-6bd30931dce9",
-      "passengerName": "Navneet Singh",
-      "passengerEmail": "navneet@example.com",
+      "passengerName": "Rohani Verma",
+      "passengerEmail": "rohani.verma@example.com",
       "seatNumber": "12A"
     }
     ```
