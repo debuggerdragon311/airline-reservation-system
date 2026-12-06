@@ -7,8 +7,7 @@ seat reservations, and what happens when two people try to book the same seat at
 
 </div>
 
-> **Status:** Work in progress. Flight catalog and search are live. Booking concurrency engine is 
-next.
+> **Status:** Work in progress. Flight search catalog and concurrency-safe seat booking are live.
 
 ### Running it locally
 
